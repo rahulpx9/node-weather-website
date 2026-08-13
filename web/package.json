@@ -1,1 +1,1 @@
-{"name":"web","version":"1.0.0","private":true,"dependencies":{"express":"4.21.2"}}
+{"name":"web","version":"1.0.0","private":true,"dependencies":{"express":"4.21.2","is-buffer":"2.0.5"}}
