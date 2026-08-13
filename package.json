@@ -1,1 +1,1 @@
-{"name":"npm-root-lock-e2e","version":"1.0.0","private":true,"dependencies":{"express":"4.21.2","lodash":"4.17.21"}}
+{"name":"npm-root-lock-e2e","version":"1.0.0","private":true,"dependencies":{"express":"4.21.2","lodash":"4.17.21","uuid":"11.1.0"}}
