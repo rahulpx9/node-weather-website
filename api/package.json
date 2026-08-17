@@ -1,1 +1,10 @@
-{"name":"api","version":"1.0.0","private":true,"dependencies":{"lodash":"4.17.21","wrappy":"1.0.2"}}
+{
+  "name": "api",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "lodash": "4.17.21",
+    "wrappy": "1.0.2"
+  },
+  "cacheNonce": "jsonfix-5d908e8"
+}
