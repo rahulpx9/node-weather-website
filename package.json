@@ -1,1 +1,11 @@
-{"name":"npm-npmrc-e2e","version":"1.0.0","private":true,"dependencies":{"express":"4.21.2","lodash":"4.17.21","once":"1.4.0"}}
+{
+  "name": "npm-npmrc-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "express": "4.21.2",
+    "lodash": "4.17.21",
+    "once": "1.4.0"
+  },
+  "cacheNonce": "jsonfix-5d908e8"
+}
