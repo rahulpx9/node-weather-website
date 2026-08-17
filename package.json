@@ -1,1 +1,9 @@
-{"name":"alternative-manager","version":"1.0.0","private":true,"dependencies":{"lodash":"4.17.21"}}
+{
+  "name": "alternative-manager",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "lodash": "4.17.21"
+  },
+  "x-head-e2e": "J-yarn-20260817183120"
+}
