@@ -1,1 +1,10 @@
-{"name":"npm-package-only-e2e","version":"1.0.0","private":true,"dependencies":{"express":"4.21.2","lodash":"4.17.21"}}
+{
+  "name": "npm-package-only-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "express": "4.21.2",
+    "lodash": "4.17.21"
+  },
+  "cacheNonce": "jsonfix-5d908e8"
+}
