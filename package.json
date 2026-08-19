@@ -7,5 +7,6 @@
     "lodash": "4.17.21"
   },
   "cacheNonce": "gitclean-5d908e8-r2-gitclean-json-ci",
-  "x-head-e2e": "p-json-ci-20260817193300"
+  "x-head-e2e": "p-json-ci-20260817193300",
+  "x-plan-e2e": "q-json-ci-20260819112500"
 }
