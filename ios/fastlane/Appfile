@@ -1,0 +1,5 @@
+app_identifier("com.rahulpx9.weatherapp")
+apple_id(ENV["FASTLANE_APPLE_ID"])
+
+itc_team_id(ENV["FASTLANE_ITC_TEAM_ID"])
+team_id(ENV["FASTLANE_TEAM_ID"])

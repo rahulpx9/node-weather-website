@@ -1,0 +1,20 @@
+default_platform(:ios)
+
+platform :ios do
+  desc "Install CocoaPods dependencies"
+  lane :bootstrap do
+    cocoapods
+  end
+
+  desc "Run the unit test suite"
+  lane :test do
+    scan(scheme: "WeatherApp")
+  end
+
+  desc "Build and upload a TestFlight build"
+  lane :beta do
+    increment_build_number
+    build_app(scheme: "WeatherApp")
+    upload_to_testflight
+  end
+end

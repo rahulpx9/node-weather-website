@@ -1,0 +1,7 @@
+platform :ios, '15.0'
+use_frameworks!
+
+target 'WeatherApp' do
+  pod 'Alamofire', '~> 5.9'
+  pod 'SwiftyJSON', '~> 5.0'
+end
