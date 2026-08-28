@@ -1,0 +1,15 @@
+PODS:
+  - Alamofire (5.9.1)
+  - SwiftyJSON (5.0.2)
+
+DEPENDENCIES:
+  - Alamofire (~> 5.9)
+  - SwiftyJSON (~> 5.0)
+
+SPEC CHECKSUMS:
+  Alamofire: 3ec4a03e2ce38f37d69c81b0f4c299d0f2e28212
+  SwiftyJSON: 302a26f61aede9d90ec02244d128b19a1276b71
+
+PODFILE CHECKSUM: 9b1e9f7c0c2b2c1a7e9f6a4e6f0c9d3b1a8e2f7c
+
+COCOAPODS: 1.15.2
