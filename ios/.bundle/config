@@ -1,0 +1,5 @@
+---
+# internal mirror: required, we are air-gapped
+BUNDLE_MIRROR__HTTPS://RUBYGEMS__ORG/: "https://mirror.internal"
+BUNDLE_PATH: "custom/gems"
+BUNDLE_JOBS: 4
