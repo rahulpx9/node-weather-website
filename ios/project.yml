@@ -1,0 +1,26 @@
+name: WeatherApp
+options:
+  bundleIdPrefix: com.dronecache.test
+packages:
+  swift-log:
+    url: https://github.com/apple/swift-log.git
+    exactVersion: 1.5.4
+targets:
+  WeatherApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: Sources
+    dependencies:
+      - package: swift-log
+        product: Logging
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dronecache.test.WeatherApp
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  WeatherApp:
+    build:
+      targets:
+        WeatherApp: all
