@@ -11,6 +11,12 @@ platform :ios do
     scan(scheme: "WeatherApp")
   end
 
+  desc "CI entrypoint: bootstrap dependencies then run tests"
+  lane :ci do
+    bootstrap
+    test
+  end
+
   desc "Build and upload a TestFlight build"
   lane :beta do
     increment_build_number
